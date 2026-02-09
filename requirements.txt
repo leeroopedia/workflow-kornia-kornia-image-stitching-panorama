@@ -1,0 +1,10 @@
+# Core dependencies
+torch>=2.0.0
+kornia>=0.7.0
+kornia-rs>=0.1.0
+
+# Optional: visualization
+matplotlib>=3.5.0
+
+# Optional: testing
+pytest>=7.0.0

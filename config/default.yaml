@@ -1,0 +1,25 @@
+# Default configuration for the panorama stitching pipeline.
+#
+# Adjust these settings to trade off between quality and speed.
+
+# Feature matcher
+matcher:
+  name: loftr
+  # LoFTR pretrained weights: "outdoor" | "indoor" | "indoor_new"
+  # Use "outdoor" for landscapes, cityscapes, and general scenes.
+  # Use "indoor" or "indoor_new" for indoor environments.
+  pretrained: outdoor
+
+# Homography estimation
+estimator:
+  # "ransac" — robust, handles outlier matches (recommended)
+  # "vanilla" — plain DLT, faster but sensitive to outliers
+  method: ransac
+
+# Device
+device: null  # null = auto-select (cuda if available, else cpu)
+
+# Output
+output:
+  path: output/panorama.jpg
+  visualize: false
